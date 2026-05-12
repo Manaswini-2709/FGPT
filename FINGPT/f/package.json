@@ -1,0 +1,38 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@react-native-picker/picker": "2.11.0",
+    "@react-navigation/native": "^7.1.14",
+    "@react-navigation/native-stack": "^7.3.21",
+    "axios": "^1.10.0",
+    "expo": "~53.0.12",
+    "expo-document-picker": "~13.1.6",
+    "expo-file-system": "~18.1.10",
+    "expo-sharing": "~13.1.5",
+    "expo-status-bar": "~2.2.3",
+    "form-data": "^4.0.3",
+    "react": "19.0.0",
+    "react-native": "0.79.4",
+    "react-native-animatable": "^1.4.0",
+    "react-native-get-random-values": "~1.11.0",
+    "react-native-multiple-select": "^0.5.12",
+    "react-native-polyfill-globals": "^3.1.0",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "web-streams-polyfill": "^3.3.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@react-native-community/cli": "^19.1.0"
+  },
+  "private": true
+}
